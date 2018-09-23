@@ -19,5 +19,23 @@ sudo apt update
 sudo apt install -y vim
 
 #Know issue meet
-parse error when change bbb-layer.conf file
+## parse error when change bbb-layer.conf file
 ndicates that you lacks an ending " in your definition of BBLAYERS in conf/bblayers.conf
+
+## Fetching error
+**Manual download packet**
+
+Ex:
+wget http://dev.gateworks.com/sources/evtest-1.25.tar.bz2
+
+**Copy packet to download sources dir**
+
+cp evtest-1.25.tar.bz2 downloads/
+
+touch downloads/evtest-1.25.tar.bz2.done
+
+**Re-buid**
+
+Ex
+
+bitbake gateworks-image-multimedia
