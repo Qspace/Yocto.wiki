@@ -23,8 +23,11 @@ sudo apt install -y vim
 ndicates that you lacks an ending " in your definition of BBLAYERS in conf/bblayers.conf
 
 ## Fetching error
-**Manual download packet**
+
 https://wiki.dave.eu/index.php/Working_with_the_Yocto_build_system
+
+**Manual download packet**
+
 Ex:
 wget http://dev.gateworks.com/sources/evtest-1.25.tar.bz2
 
