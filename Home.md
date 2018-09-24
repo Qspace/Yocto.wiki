@@ -24,7 +24,7 @@ ndicates that you lacks an ending " in your definition of BBLAYERS in conf/bblay
 
 ## Fetching error
 **Manual download packet**
-
+https://wiki.dave.eu/index.php/Working_with_the_Yocto_build_system
 Ex:
 wget http://dev.gateworks.com/sources/evtest-1.25.tar.bz2
 
