@@ -1,5 +1,10 @@
 https://jumpnowtek.com/beaglebone/Working-on-the-BeagleBone-kernel.html
 
+#Restart bitbake build environment
+
+-For EA Yocto
+ source setup-environment build_dir
+
 #Menuconfig
 
 bitbake -c menuconfig virtual/kernel
