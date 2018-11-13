@@ -1,5 +1,7 @@
 # Check kernel recipe to find the location of original defconfig file
+
 Ex for Emcraft kernel recipe
+
 do_subst_cfg() {
         cp -a ${WORKDIR}/*.dts ${S}/arch/arm64/boot/dts/
         cp -a ${WORKDIR}/imx8m-som.kernel ${S}/arch/arm64/configs/defconfig
