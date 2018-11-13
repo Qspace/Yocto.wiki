@@ -1,10 +1,11 @@
 # Check kernel recipe to find the location of original defconfig file
 Ex for Emcraft kernel recipe
-# For linux-imx build, kernel configuration installs as defconfig
 do_subst_cfg() {
         cp -a ${WORKDIR}/*.dts ${S}/arch/arm64/boot/dts/
         cp -a ${WORKDIR}/imx8m-som.kernel ${S}/arch/arm64/configs/defconfig
 }
+
+# For linux-imx build, kernel configuration installs as defconfig
 
 # **For BBB**
 https://jumpnowtek.com/beaglebone/Working-on-the-BeagleBone-kernel.html
