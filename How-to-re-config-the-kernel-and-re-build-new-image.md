@@ -57,3 +57,9 @@ cp .config to sources/meta-emcraft/recipes-kernel/linux/linux-imx/imx8m-som.kern
 bitbake -c cleansstate virtual/kernel && bitbake virtual/kernel
 
 
+# Emcraft Build kernel without bitbake
+
+Go to /home/metran/Quyen/imx8m-fsl-bsp/build-emcraft-wl/tmp/work/imx8m_som-poky-linux/linux-imx/4.9.88-r0/
+There is a Makefile to build kernel, you must setup environment with is needed for build kernel.
+
+
